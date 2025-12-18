@@ -1,0 +1,41 @@
+{
+  "cookies": [
+    {
+      "name": "sessionid",
+      "value": "78321249797%3AbiWNTnwRnxv5WK%3A4%3AAYg7LbBko3qgIfpiV9Jb23Eev25qaQBMhe-G0GrL7w",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1769999999,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ds_user_id",
+      "value": "78321249797",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1769999999,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "csrftoken",
+      "value": "cUYyFFgDvO8GKwdlNVkZ5OBpwhevMd9c",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1769999999,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+
+  "origins": [
+    {
+      "origin": "https://www.instagram.com",
+      "localStorage": []
+    }
+  ]
+}

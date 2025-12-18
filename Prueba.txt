@@ -1,0 +1,5 @@
+1.  Scrapear con cualquier metodo revisado - Listo
+2. los seguidos de la cuenta @nayely.nxx - Listo 
+3. recuperar: Seguidores, seguidos, biografia, descripcion, excel o csv, o txt
+4. Que estrategia realizaria en la creacion de su software en base a los patrones encontrados. 
+5. Subir a git, subir el git y excel
